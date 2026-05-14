@@ -1,0 +1,133 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+a {
+  text-decoration: none;
+}
+ul,
+ol {
+  list-style: none;
+}
+.container {
+  max-width: 1240px;
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+/* Header */
+.header__block {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 25px;
+  margin-bottom: 16px;
+}
+.header__search {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  border: 1px solid #ddd;
+  border-radius: 40px;
+  padding: 9px 13px;
+}
+.header__search span {
+  font-weight: 600;
+  font-size: 19px;
+  line-height: 157%;
+  color: #222;
+}
+.header__icon_block {
+  border-radius: 16px;
+  width: 32px;
+  height: 32px;
+  background-color: #ff385f;
+  padding: 9px;
+}
+.header__search_text {
+  font-weight: 400;
+  font-size: 19px;
+  line-height: 157%;
+  color: #717171;
+}
+.header__link_block {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+.header__text {
+  font-weight: 600;
+  font-size: 19px;
+  line-height: 129%;
+  color: #222;
+}
+.header__other_page {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  border: 1px solid #ddd;
+  border-radius: 21px;
+  padding: 7px 25px 7px 25px;
+}
+/* Banner */
+.banner{
+  margin-top: 50px;
+}
+.banner__list{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  align-items: center;
+}
+.banner__item:hover{
+  color: black;
+  text-decoration: underline;
+}
+/* Product */
+.product__block {
+  margin-top: 50px;
+  margin-bottom: 50px;
+}
+.product__list {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  row-gap: 25px;
+}
+.product__item {
+  width: 272px;
+  transition: 0.5s;
+}
+.product__item:hover{
+  transform: translateY(-9px);
+}
+.product__item_title_block {
+  display: flex;
+  align-items: center;
+  gap: 115px;
+}
+.product__item_title_block span {
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 127%;
+  text-align: right;
+  color: #222;
+}
+.product__item_title {
+  font-weight: 600;
+  font-size: 15px;
+  line-height: 127%;
+  color: #222;
+  margin-bottom: 5px;
+}
+.product__item_text {
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 127%;
+  color: #717171;
+  margin-bottom: 5px;
+}
